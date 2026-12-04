@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>ATLAS: методология аудита производства · ТЕХНОФЬЮЖН</title>
+  <meta name="description" content="ATLAS: аудит производства в трёх измерениях: оборудование, процессы и информационные системы. Срок от 4 недель, на выходе пять документов, включая дорожную карту." />
+  <meta name="theme-color" content="#07090c" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ATLAS: методология аудита производства" />
+  <meta property="og:description" content="Показывает, где автоматизация даст эффект и с чего начинать." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;800&text=TECHNOFUSIDRALG%26%20&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="assets/favicon.ico" sizes="any" />
+  <link rel="icon" href="assets/favicon.png" type="image/png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <script>document.documentElement.classList.replace("no-js", "js");</script>
+</head>
+<body class="page-atlas">
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.81.36 1.6.68 2.35a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.75.32 1.54.55 2.35.68A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9L2.4 18a2 2 0 0 0 1.7 3h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 19V5M4 19h16"/><path d="M8 15l3-4 3 2 5-6"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></symbol>
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></symbol>
+    <symbol id="i-analysis" viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8.2 7.4l2.7 8.2M15.8 7.4l-2.7 8.2M8.5 6h7"/></symbol>
+    <symbol id="i-systems" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M9 9h6v6H9z"/><path d="M9 4v3M15 4v3M9 17v3M15 17v3M4 9h3M4 15h3M17 9h3M17 15h3"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 4.5l9 5-9 5-9-5 9-5z"/><path d="M3 14.5l9 5 9-5"/></symbol>
+    <symbol id="i-coins" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M4 16V6a2 2 0 0 1 2-2h10"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-4.5 7-11a7 7 0 1 0-14 0c0 6.5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <radialGradient id="lg-h" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#2eb5e8" stop-opacity=".45"/><stop offset=".5" stop-color="#2eb5e8" stop-opacity=".16"/><stop offset="1" stop-color="#2eb5e8" stop-opacity="0"/></radialGradient><radialGradient id="lg-c" cx="42%" cy="38%" r="62%"><stop offset="0" stop-color="#fff"/><stop offset=".6" stop-color="#f2fbff"/><stop offset="1" stop-color="#bfeeff"/></radialGradient>
+    <symbol id="logo-mark" viewBox="0 0 100 100" overflow="visible"><circle cx="50" cy="50" r="17" fill="url(#lg-h)"/><path d="M20.170 58.645A46 20 -48.000 1 0 55.480 19.430A41 16.5 -48.000 1 1 20.170 58.645ZM63.694 77.875A46 20 212.000 1 0 18.943 49.912A41 16.5 212.000 1 1 63.694 77.875Z" fill="currentColor"/><circle cx="50" cy="50" r="11.2" fill="none" stroke="#2eb5e8" stroke-width="2"/><circle cx="50" cy="50" r="9" fill="url(#lg-c)"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">К содержанию</a>
+
+  <header class="hdr is-on-dark" data-header>
+    <div class="hdr-bar">
+      <div class="shell hdr-row">
+        <a class="hdr-logo logo" href="index.html" aria-label="ТЕХНОФЬЮЖН, на главную">
+          <svg class="logo-mark" aria-hidden="true"><use href="#logo-mark"/></svg>
+          <span class="logo-word"><span class="logo-name"><i>TECH</i><b>NO</b>FUSION</span><small class="logo-sub">INDUSTRIAL IOT &amp; INTEGRATION</small></span>
+        </a>
+        <nav class="hdr-nav" aria-label="Основная навигация">
+          <button class="hdr-link" type="button" data-mega="services" aria-expanded="false" aria-controls="mega-services">Услуги <svg class="ic i-chev"><use href="#i-chev"/></svg></button>
+          <a class="hdr-link" href="atlas.html" aria-current="page">ATLAS</a>
+          <a class="hdr-link" href="index.html#process">Как работаем</a>
+          <button class="hdr-link" type="button" data-mega="company" aria-expanded="false" aria-controls="mega-company">Компания <svg class="ic i-chev"><use href="#i-chev"/></svg></button>
+          <a class="hdr-link" href="contacts.html">Контакты</a>
+        </nav>
+        <div class="hdr-actions">
+          <a class="hdr-phone" href="tel:+79650036305" aria-label="Позвонить: +7 965 003-63-05"><svg class="ic"><use href="#i-phone"/></svg><span>+7 965 003-63-05</span></a>
+          <button class="btn btn--primary btn--sm" type="button" data-lead="audit">Запросить аудит</button>
+          <button class="hdr-burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="mnav" data-burger><span></span><span></span></button>
+        </div>
+      </div>
+      <div class="hdr-progress" aria-hidden="true"><span></span></div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================== HERO -->
+    <section class="ahero" data-hero-dark>
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="shell ahero-grid">
+        <div class="ahero-copy">
+          <h1 class="ahero-title" data-intro style="--i:1">ATLAS<sup>©</sup></h1>
+          <p class="ahero-expand" data-intro style="--i:2"><b>A</b>udit of <b>T</b>echnology, <b>L</b>ean <b>A</b>nd <b>S</b>ystems</p>
+          <p class="ahero-tagline" data-intro style="--i:3">Показывает, где автоматизация даст эффект и&nbsp;с&nbsp;чего начинать</p>
+          <div class="hero-cta" data-intro style="--i:4">
+            <button class="btn btn--light btn--lg" type="button" data-lead="audit">Запросить аудит <svg class="ic i-arrow"><use href="#i-arrow"/></svg></button>
+            <a class="btn btn--glass btn--lg" href="#result">Что вы получите</a>
+          </div>
+        </div>
+        <div class="ahero-orbit" data-intro style="--i:3" aria-hidden="true">
+          <div class="orbit" data-orbit data-orbit-auto>
+            <span class="orbit-label orbit-label--t" data-dim-label="t"><i>T</i>Технологии</span>
+            <span class="orbit-label orbit-label--l" data-dim-label="l"><i>L</i>Процессы</span>
+            <span class="orbit-label orbit-label--s" data-dim-label="s"><i>S</i>Системы</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="subnav-wrap">
+      <nav class="seg subnav" data-subnav aria-label="Разделы страницы">
+        <span class="seg-thumb" aria-hidden="true"></span>
+        <a class="seg-btn" href="#essence">Суть</a>
+        <a class="seg-btn" href="#dimensions">Измерения</a>
+        <a class="seg-btn" href="#value">Что даёт</a>
+        <a class="seg-btn" href="#diff">Отличия</a>
+        <a class="seg-btn" href="#result">Результат</a>
+      </nav>
+    </div>
+
+    <!-- ============================== ESSENCE -->
+    <section class="section" id="essence" style="padding-top:clamp(72px,8vw,112px)">
+      <div class="shell essence" data-stagger>
+        <div class="essence-main" data-reveal>
+          <p class="big">ATLAS это методология комплексного аудита производственного предприятия. Она показывает, где цифровизация даст <em>измеримый эффект</em> и&nbsp;с&nbsp;чего её начинать.</p>
+          <p class="lead">Сначала разбираемся, как работает производство и где теряются время, ресурсы и данные. Затем предлагаем решение и оцениваем, окупится ли оно.</p>
+        </div>
+        <aside class="essence-side" data-reveal>
+          <span class="chip chip--glass" style="align-self:flex-start">Формат</span>
+          <h3>Аудит от&nbsp;4&nbsp;недель</h3>
+          <p>На выходе пять документов: от отчёта о текущем состоянии до дорожной карты внедрения.</p>
+          <button class="btn btn--light" type="button" data-lead="audit">Запросить аудит <svg class="ic i-arrow"><use href="#i-arrow"/></svg></button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================== DIMENSIONS -->
+    <section class="section section--soft" id="dimensions">
+      <div class="shell">
+        <div class="sec-head sec-head--split" data-reveal>
+          <div style="display:grid;gap:20px">
+            <h2 class="h-xl">Что оцениваем</h2>
+          </div>
+          <p class="lead">Больше всего теряется при передаче данных и задач между оборудованием, процессами и информационными системами. Поэтому оцениваем их в одной работе.</p>
+        </div>
+
+        <div class="dims-layout">
+          <div class="venn-card" data-reveal="scale" aria-hidden="true">
+            <svg class="venn" viewBox="0 0 440 400" data-venn data-on="">
+              <circle class="v-c v-t" cx="160" cy="150" r="118" fill="#2f7cf0" stroke="#5f9bff"/>
+              <circle class="v-c v-l" cx="280" cy="150" r="118" fill="#8a5cf6" stroke="#ac8bff"/>
+              <circle class="v-c v-s" cx="220" cy="255" r="118" fill="#0ea5a0" stroke="#3fd6c8"/>
+              <text class="v-letter" x="108" y="128" text-anchor="middle">T</text>
+              <text class="v-name" x="108" y="150" text-anchor="middle">Технологии</text>
+              <text class="v-letter" x="332" y="128" text-anchor="middle">L</text>
+              <text class="v-name" x="332" y="150" text-anchor="middle">Процессы</text>
+              <text class="v-letter" x="220" y="318" text-anchor="middle">S</text>
+              <text class="v-name" x="220" y="340" text-anchor="middle">Системы</text>
+              <circle class="v-pulse" cx="220" cy="186" r="30"/>
+              <circle class="v-core" cx="220" cy="186" r="30"/>
+              <text class="v-core-txt" x="220" y="190" text-anchor="middle">СВЯЗИ</text>
+            </svg>
+            <p class="venn-cap"><b>Основные потери</b> находятся на пересечении трёх уровней</p>
+          </div>
+
+          <div class="dim-cards" data-stagger>
+            <article class="dim-card" data-venn-key="t" style="--c:var(--c-audit)" data-reveal tabindex="0">
+              <span class="dim-card-letter" aria-hidden="true">T</span>
+              <div class="dim-card-top"><span class="mui-letter" style="--c:var(--c-audit)">T</span><span class="chip">Technology</span></div>
+              <h3>Технологии</h3>
+              <p>Оборудование, датчики, АСУ ТП, уровень автоматизации и доступность данных с производства. Что можно подключить и как собрать единую картину в реальном времени.</p>
+              <div class="dim-tags"><span class="chip">Оборудование</span><span class="chip">Датчики</span><span class="chip">АСУ ТП</span><span class="chip">Доступность данных</span></div>
+            </article>
+            <article class="dim-card" data-venn-key="l" style="--c:var(--c-analysis)" data-reveal tabindex="0">
+              <span class="dim-card-letter" aria-hidden="true">L</span>
+              <div class="dim-card-top"><span class="mui-letter" style="--c:var(--c-analysis)">L</span><span class="chip">Lean</span></div>
+              <h3>Процессы</h3>
+              <p>Потери, узкие места, простои, ручные операции, разрывы между планированием и исполнением. Часть эффекта получаем ещё до внедрения ИТ.</p>
+              <div class="dim-tags"><span class="chip">Потери</span><span class="chip">Узкие места</span><span class="chip">Простои</span><span class="chip">Ручные операции</span><span class="chip">План и факт</span></div>
+            </article>
+            <article class="dim-card" data-venn-key="s" style="--c:var(--c-arch)" data-reveal tabindex="0">
+              <span class="dim-card-letter" aria-hidden="true">S</span>
+              <div class="dim-card-top"><span class="mui-letter" style="--c:var(--c-arch)">S</span><span class="chip">Systems</span></div>
+              <h3>Информационные системы</h3>
+              <p>ERP, MES, учёт, Excel и то, как данные проходят между уровнями. Находим дублирование, ручной перенос данных и точки интеграции.</p>
+              <div class="dim-tags"><span class="chip">ERP</span><span class="chip">MES</span><span class="chip">Учёт</span><span class="chip">Excel</span><span class="chip">Интеграции</span></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== VALUE -->
+    <section class="section" id="value">
+      <div class="shell">
+        <div class="sec-head" data-reveal>
+          <h2 class="h-xl">Что даёт аудит</h2>
+        </div>
+        <div class="bento" data-stagger>
+          <article class="bento-card" data-reveal>
+            <span class="chip">Картина</span>
+            <h3>Объективная картина производства</h3>
+            <p>Карта текущего состояния, собранная по данным обследования всех подразделений.</p>
+            <div class="bento-visual" aria-hidden="true">
+              <div class="mapviz">
+                <i style="--a:.1"></i><i style="--a:.2"></i><i style="--a:.14"></i><i style="--a:.3"></i><i style="--a:.12"></i><i style="--a:.08"></i><i style="--a:.22"></i><i style="--a:.4"></i><i style="--a:.16"></i><i style="--a:.1"></i><i style="--a:.26"></i><i style="--a:.12"></i>
+                <i style="--a:.18"></i><i style="--a:.35"></i><i class="is-hot"></i><i style="--a:.5"></i><i style="--a:.2"></i><i style="--a:.14"></i><i style="--a:.3"></i><i style="--a:.6"></i><i style="--a:.28"></i><i style="--a:.12"></i><i style="--a:.4"></i><i style="--a:.18"></i>
+                <i style="--a:.12"></i><i style="--a:.22"></i><i style="--a:.4"></i><i style="--a:.2"></i><i style="--a:.1"></i><i style="--a:.3"></i><i style="--a:.55"></i><i class="is-hot"></i><i style="--a:.4"></i><i style="--a:.2"></i><i style="--a:.16"></i><i style="--a:.1"></i>
+                <i style="--a:.08"></i><i style="--a:.14"></i><i style="--a:.2"></i><i style="--a:.12"></i><i style="--a:.3"></i><i style="--a:.18"></i><i style="--a:.22"></i><i style="--a:.35"></i><i style="--a:.14"></i><i style="--a:.1"></i><i style="--a:.2"></i><i style="--a:.08"></i>
+              </div>
+            </div>
+          </article>
+          <article class="bento-card bento-card--dark" data-reveal>
+            <span class="chip chip--dark">Эффект</span>
+            <h3>Приоритеты по эффекту</h3>
+            <p>Каждая инициатива оценена по влиянию и сложности внедрения.</p>
+            <div class="bento-visual kpi-chips" aria-hidden="true">
+              <span class="kpi-chip"><i><svg class="ic"><use href="#i-chart"/></svg></i>OEE</span>
+              <span class="kpi-chip"><i><svg class="ic"><use href="#i-coins"/></svg></i>Себестоимость</span>
+              <span class="kpi-chip"><i><svg class="ic"><use href="#i-clock"/></svg></i>Сроки</span>
+              <span class="kpi-chip"><i><svg class="ic"><use href="#i-target"/></svg></i>Качество</span>
+            </div>
+          </article>
+          <article class="bento-card" data-reveal>
+            <span class="chip">Бюджет</span>
+            <h3>Защита инвестиций</h3>
+            <p>Бюджет не уходит на решения, которые не закрывают реальных проблем предприятия.</p>
+            <svg class="ic shield" aria-hidden="true"><use href="#i-shield"/></svg>
+          </article>
+          <article class="bento-card bento-card--brand" data-reveal>
+            <span class="chip chip--glass">План</span>
+            <h3>Готовая дорожная карта</h3>
+            <p>Пошаговый план цифровизации: этапы, сроки и ожидаемый результат.</p>
+            <div class="road" aria-hidden="true">
+              <div><i>1</i><b>Быстрые улучшения</b></div>
+              <div><i>2</i><b>Пилот</b></div>
+              <div><i>3</i><b>Тиражирование</b></div>
+              <div><i>4</i><b>Эксплуатация</b></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== DIFFERENCES -->
+    <section class="section section--soft" id="diff">
+      <div class="shell">
+        <div class="sec-head sec-head--split" data-reveal>
+          <div style="display:grid;gap:20px">
+            <h2 class="h-xl">Чем ATLAS отличается</h2>
+          </div>
+          <p class="lead">Большинство аудитов оценивают одно направление: ИТ, процессы или оборудование. ATLAS связывает все три уровня.</p>
+        </div>
+        <div class="diff-grid" data-stagger>
+          <article class="diff" data-reveal style="background:#fff">
+            <span class="diff-n" aria-hidden="true">01</span>
+            <div><h3>Три измерения в одном аудите</h3><p>Оборудование, процессы и ИТ оцениваем вместе. Аудит одного направления не видит потерь, которые возникают между ними.</p></div>
+          </article>
+          <article class="diff" data-reveal style="background:#fff">
+            <span class="diff-n" aria-hidden="true">02</span>
+            <div><h3>Рекомендации от практиков</h3><p>Методологию создала команда, которая сама внедряет MES и IIoT. Каждая рекомендация технически реализуема.</p></div>
+          </article>
+          <article class="diff" data-reveal style="background:#fff">
+            <span class="diff-n" aria-hidden="true">03</span>
+            <div><h3>Независимость от вендора</h3><p>Предлагаем то, что подходит предприятию: развитие существующих систем, точечную автоматизацию или комплексную платформу.</p></div>
+          </article>
+          <article class="diff" data-reveal style="background:#fff">
+            <span class="diff-n" aria-hidden="true">04</span>
+            <div><h3>Сначала процессы, потом цифра</h3><p>Сначала выстраиваем процессы, затем закрепляем их цифровыми инструментами. Автоматизация неработающего процесса эффекта не даёт.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== RESULT -->
+    <section class="section" id="result">
+      <div class="shell deliver">
+        <div class="docs" data-docs data-reveal="scale" aria-hidden="true">
+          <figure class="doc" style="--g:var(--g-audit)">
+            <div class="doc-head"><i><svg class="ic"><use href="#i-chart"/></svg></i><small>Документ 01</small></div>
+            <h5>Отчёт о текущем состоянии</h5>
+            <div class="doc-lines"><i></i><i style="--w:82%"></i><i style="--w:64%"></i></div>
+            <div class="doc-fig">
+              <div style="width:100%;display:grid;gap:8px">
+                <div class="p-line"><span class="mui-letter" style="--c:var(--c-audit);width:22px;height:22px;border-radius:7px;font-size:10px">T</span><div class="p-bar"><i style="--w:56%;--c:var(--c-audit);transform:none"></i></div></div>
+                <div class="p-line"><span class="mui-letter" style="--c:var(--c-analysis);width:22px;height:22px;border-radius:7px;font-size:10px">L</span><div class="p-bar"><i style="--w:38%;--c:var(--c-analysis);transform:none"></i></div></div>
+                <div class="p-line"><span class="mui-letter" style="--c:var(--c-arch);width:22px;height:22px;border-radius:7px;font-size:10px">S</span><div class="p-bar"><i style="--w:47%;--c:var(--c-arch);transform:none"></i></div></div>
+              </div>
+            </div>
+            <div class="doc-foot"><span>ATLAS</span><span>01 / 05</span></div>
+          </figure>
+          <figure class="doc" style="--g:var(--g-analysis)">
+            <div class="doc-head"><i><svg class="ic"><use href="#i-map"/></svg></i><small>Документ 02</small></div>
+            <h5>Карта потерь и узких мест</h5>
+            <div class="doc-lines"><i style="--w:90%"></i><i style="--w:70%"></i></div>
+            <div class="doc-fig">
+              <div class="mapviz">
+                <i style="--a:.1"></i><i style="--a:.3"></i><i style="--a:.16"></i><i style="--a:.5"></i><i style="--a:.12"></i><i style="--a:.2"></i><i style="--a:.1"></i><i style="--a:.3"></i><i style="--a:.14"></i><i style="--a:.22"></i><i style="--a:.1"></i><i style="--a:.18"></i>
+                <i style="--a:.2"></i><i class="is-hot"></i><i style="--a:.4"></i><i style="--a:.22"></i><i style="--a:.1"></i><i style="--a:.3"></i><i style="--a:.6"></i><i style="--a:.2"></i><i style="--a:.12"></i><i class="is-hot"></i><i style="--a:.3"></i><i style="--a:.1"></i>
+                <i style="--a:.12"></i><i style="--a:.2"></i><i style="--a:.14"></i><i style="--a:.3"></i><i style="--a:.5"></i><i style="--a:.18"></i><i style="--a:.1"></i><i style="--a:.2"></i><i style="--a:.4"></i><i style="--a:.1"></i><i style="--a:.16"></i><i style="--a:.22"></i>
+              </div>
+            </div>
+            <div class="doc-foot"><span>ATLAS</span><span>02 / 05</span></div>
+          </figure>
+          <figure class="doc" style="--g:var(--g-arch)">
+            <div class="doc-head"><i><svg class="ic"><use href="#i-layers"/></svg></i><small>Документ 03</small></div>
+            <h5>Целевая архитектура</h5>
+            <div class="doc-lines"><i style="--w:76%"></i><i style="--w:58%"></i></div>
+            <div class="doc-fig">
+              <div style="display:grid;gap:6px;justify-items:center;font:600 11px/1 var(--font-text)">
+                <span style="padding:7px 12px;border-radius:8px;background:var(--ink);color:#fff">ERP</span>
+                <span style="display:flex;gap:6px"><span style="padding:7px 10px;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1px var(--line)">MES</span><span style="padding:7px 10px;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1px var(--line)">Склад</span></span>
+                <span style="padding:7px 12px;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 1px var(--line)">SCADA</span>
+                <span style="display:flex;gap:6px"><span style="padding:7px 8px;border-radius:8px;background:rgba(14,165,160,.14);color:#066b67">IoT</span><span style="padding:7px 8px;border-radius:8px;background:rgba(14,165,160,.14);color:#066b67">IoT</span><span style="padding:7px 8px;border-radius:8px;background:rgba(14,165,160,.14);color:#066b67">IoT</span></span>
+              </div>
+            </div>
+            <div class="doc-foot"><span>ATLAS</span><span>03 / 05</span></div>
+          </figure>
+          <figure class="doc" style="--g:linear-gradient(140deg,#191c1f,#3a4048)">
+            <div class="doc-head"><i><svg class="ic"><use href="#i-target"/></svg></i><small>Документ 04</small></div>
+            <h5>Перечень инициатив с оценкой эффекта</h5>
+            <div class="doc-fig" style="place-items:stretch">
+              <div style="display:grid;gap:6px;align-content:center;font-size:11px">
+                <div style="display:flex;justify-content:space-between;padding:7px 9px;border-radius:8px;background:#fff"><span>Инициатива 1</span><b style="color:var(--ok)">высокий</b></div>
+                <div style="display:flex;justify-content:space-between;padding:7px 9px;border-radius:8px;background:#fff"><span>Инициатива 2</span><b style="color:var(--ok)">высокий</b></div>
+                <div style="display:flex;justify-content:space-between;padding:7px 9px;border-radius:8px;background:#fff"><span>Инициатива 3</span><b style="color:#c7820e">средний</b></div>
+                <div style="display:flex;justify-content:space-between;padding:7px 9px;border-radius:8px;background:#fff"><span>Инициатива 4</span><b style="color:var(--text-3)">низкий</b></div>
+              </div>
+            </div>
+            <div class="doc-foot"><span>ATLAS</span><span>04 / 05</span></div>
+          </figure>
+          <figure class="doc" style="--g:var(--g-systems)">
+            <div class="doc-head"><i><svg class="ic"><use href="#i-route"/></svg></i><small>Документ 05</small></div>
+            <h5>Дорожная карта внедрения</h5>
+            <div class="doc-lines"><i style="--w:84%"></i><i style="--w:60%"></i></div>
+            <div class="doc-fig">
+              <div style="width:100%;display:grid;gap:7px">
+                <div style="height:12px;border-radius:6px;background:linear-gradient(90deg,#ff8f3a,#ffb547);width:34%"></div>
+                <div style="height:12px;border-radius:6px;background:linear-gradient(90deg,#ff8f3a,#ffb547);width:46%;margin-left:22%"></div>
+                <div style="height:12px;border-radius:6px;background:linear-gradient(90deg,#ff8f3a,#ffb547);width:40%;margin-left:48%"></div>
+                <div style="height:12px;border-radius:6px;background:var(--ink);width:30%;margin-left:70%"></div>
+              </div>
+            </div>
+            <div class="doc-foot"><span>ATLAS</span><span>05 / 05</span></div>
+          </figure>
+        </div>
+
+        <div style="display:grid;gap:28px" data-reveal>
+          <div class="sec-head" style="margin:0">
+            <h2 class="h-lg">Что вы получаете на&nbsp;выходе</h2>
+          </div>
+          <div class="deliver-list">
+            <button class="deliver-item" type="button" data-doc="0"><b class="n">01</b><span>Отчёт о текущем состоянии по трём измерениям</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+            <button class="deliver-item" type="button" data-doc="1"><b class="n">02</b><span>Карта потерь и узких мест</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+            <button class="deliver-item" type="button" data-doc="2"><b class="n">03</b><span>Целевая архитектура цифрового производства</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+            <button class="deliver-item" type="button" data-doc="3"><b class="n">04</b><span>Перечень инициатив с оценкой эффекта</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+            <button class="deliver-item" type="button" data-doc="4"><b class="n">05</b><span>Дорожная карта внедрения</span><svg class="ic"><use href="#i-arrow"/></svg></button>
+          </div>
+          <div><button class="btn btn--primary btn--lg" type="button" data-lead="audit">Запросить аудит ATLAS <svg class="ic i-arrow"><use href="#i-arrow"/></svg></button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CTA -->
+    <section class="section section--tight" style="padding-top:0">
+      <div class="shell">
+        <div class="cta" data-reveal="scale">
+          <div class="cta-copy">
+            <h2 class="h-xl">Запросите аудит ATLAS</h2>
+            <p class="lead">Начнём с короткого разбора без обязательств: обсудим производство и задачи и предложим объём аудита.</p>
+            <div class="cta-actions">
+              <button class="btn btn--light btn--lg" type="button" data-lead="audit">Оставить заявку <svg class="ic i-arrow"><use href="#i-arrow"/></svg></button>
+              <a class="btn btn--glass btn--lg" href="tel:+79650036305"><svg class="ic"><use href="#i-phone"/></svg>+7 965 003-63-05</a>
+            </div>
+          </div>
+          <div class="cta-visual" aria-hidden="true"><div class="orbit" data-orbit data-orbit-auto></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <div class="shell">
+      <div class="ftr-top">
+        <div class="ftr-brand">
+          <a class="logo logo--footer" href="index.html" aria-label="ТЕХНОФЬЮЖН, на главную">
+            <svg class="logo-mark" aria-hidden="true"><use href="#logo-mark"/></svg>
+            <span class="logo-word"><span class="logo-name"><i>TECH</i><b>NO</b>FUSION</span><small class="logo-sub">INDUSTRIAL IOT &amp; INTEGRATION</small></span>
+          </a>
+          <p>Аудит и цифровизация производства. Методология бизнес-аудита ATLAS©.</p>
+        </div>
+        <div class="ftr-col">
+          <h4>Услуги</h4>
+          <ul>
+            <li><a href="index.html#service-audit" data-service="audit">Бизнес-аудит ATLAS</a></li>
+            <li><a href="index.html#service-analysis" data-service="analysis">Системный анализ</a></li>
+            <li><a href="index.html#service-architecture" data-service="architecture">Проектирование архитектуры</a></li>
+            <li><a href="index.html#service-systems" data-service="systems">Промышленные системы</a></li>
+          </ul>
+        </div>
+        <div class="ftr-col">
+          <h4>Компания</h4>
+          <ul>
+            <li><a href="index.html#about">О компании</a></li>
+            <li><a href="atlas.html">Методология ATLAS</a></li>
+            <li><a href="index.html#process">Как идёт проект</a></li>
+            <li><a href="index.html#faq">Вопросы и ответы</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div class="ftr-col">
+          <h4>Связь</h4>
+          <ul>
+            <li><a href="tel:+79650036305">+7 965 003-63-05</a></li>
+            <li><a href="mailto:info@technofusion.ru">info@technofusion.ru</a></li>
+            <li><span style="color:var(--on-dark-2)">Санкт-Петербург</span></li>
+            <li><button type="button" data-lead>Оставить заявку</button></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="ftr-word" aria-hidden="true">TECHNOFUSION</div>
+    <div class="ftr-bottom">
+      <div class="shell ftr-bottom-row">
+        <span>© <span data-year>2026</span> ООО «ТЕХНОФЬЮЖН»</span>
+        <span>ATLAS© является авторской методологией компании</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
