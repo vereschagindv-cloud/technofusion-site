@@ -280,6 +280,12 @@ html.is-locked .hdr-bar { padding-right: var(--sbw); }
 .logo-name i { font-style: normal; font-weight: 600; }
 .logo-name b { font-weight: 800; }
 .logo-sub { display: block; margin-top: 5px; font-size: 8.4px; font-weight: 500; letter-spacing: 0.175em; opacity: 0.6; }
+.hdr-logo .logo-sub {
+  width: 0;
+  min-width: 100%;
+  letter-spacing: 0.04em;
+  text-align-last: justify;
+}
 .logo--footer { color: #eef2f6; }
 .logo--footer .logo-mark { width: 54px; height: 54px; }
 .logo--footer .logo-name { font-size: 22px; }
