@@ -51,11 +51,11 @@
   /* ------------------------------------------------------------------ data */
   const SERVICES = {
     audit: {
-      n: "01", tag: "Аудит", title: "Бизнес-аудит ATLAS", icon: "audit",
+      n: "01", tag: "Аудит", title: "Бизнес-аудит", icon: "audit",
       g: "var(--g-audit)", c: "var(--c-audit)",
       short: "Где автоматизация даст эффект и с чего начинать",
-      lead: "Определяем, где автоматизация даст эффект и с чего начинать. Оцениваем оборудование, процессы и информационные системы в одной работе.",
-      term: "от 4 недель", result: "Карта потерь и приоритеты",
+      lead: "Определяем, где автоматизация даст эффект и с чего начинать. Оцениваем оборудование, процессы и информационные системы в одной работе",
+      term: "от 3 недель", result: "Карта потерь и приоритеты",
       scope: [
         ["Технологии", "Оборудование, датчики, АСУ ТП и доступность данных с производства"],
         ["Процессы", "Потери, узкие места, простои, ручные операции"],
@@ -63,17 +63,16 @@
       ],
       gets: [
         ["Карта потерь", "Потери и узкие места всех подразделений в одном документе"],
-        ["Приоритеты", "Каждая инициатива с оценкой эффекта и сложности внедрения"],
+        ["Приоритеты и быстрые улучшения", "Оценка эффекта и сложности каждой инициативы. Отдельно отмечаем, что можно улучшить в первую очередь"],
         ["Дорожная карта", "Этапы, сроки и ожидаемый результат"],
       ],
-      link: ["atlas.html", "Подробнее о методологии ATLAS"],
     },
     analysis: {
       n: "02", tag: "Анализ", title: "Системный анализ", icon: "analysis",
       g: "var(--g-analysis)", c: "var(--c-analysis)",
       short: "Связать подразделения, данные и системы",
-      lead: "Описываем, как связаны подразделения, данные, ИТ и оборудование. Находим, где теряются время и данные при передаче между ними.",
-      term: "от 3 недель", result: "Модель предприятия",
+      lead: "Описываем, как связаны подразделения, данные, ИТ и оборудование. Находим, где теряются время и данные при передаче между ними",
+      term: "от 3 недель", result: "Цифровая модель предприятия",
       scope: [
         ["Подразделения", "Какие данные создаёт каждый отдел и кому их передаёт"],
         ["Данные", "Где они хранятся, где дублируются и где переносятся вручную"],
@@ -82,14 +81,14 @@
       gets: [
         ["Потери между отделами", "Где теряются время и данные, когда работа переходит из отдела в отдел"],
         ["Слепые зоны", "Проблемы, которые не видны изнутри одного подразделения"],
-        ["Единая модель", "Основа для проектирования архитектуры"],
+        ["Цифровая модель предприятия", "Схема связей между подразделениями, оборудованием и ИТ. По ней видно, кто создаёт данные и кому их передаёт"],
       ],
     },
     architecture: {
       n: "03", tag: "Архитектура", title: "Проектирование архитектуры", icon: "arch",
       g: "var(--g-arch)", c: "var(--c-arch)",
       short: "Целевая схема систем и план внедрения",
-      lead: "Проектируем целевую схему систем и интеграций и план внедрения. Подбираем решения под задачу, без лишних систем и лицензий.",
+      lead: "Проектируем целевую схему систем и интеграций и план внедрения. Подбираем решения под задачу, без лишних систем и лицензий",
       term: "от 4 недель", result: "Целевая схема и дорожная карта",
       scope: [
         ["Целевая архитектура", "Какие системы нужны и как они связаны"],
@@ -97,8 +96,8 @@
         ["План внедрения", "Этапы, риски и порядок работ"],
       ],
       gets: [
-        ["Защита бюджета", "В план не попадает то, что не окупится"],
-        ["Понятный план", "Этапы, риски и следующий шаг"],
+        ["Схема систем и интеграций", "Какие системы остаются, какие добавятся и как они будут обмениваться данными"],
+        ["Дорожная карта внедрения", "Последовательность работ, сроки и риски с учётом бюджета и действующих систем"],
         ["Независимость от вендора", "Развитие текущих систем или новое решение, в зависимости от задачи"],
       ],
     },
@@ -106,7 +105,7 @@
       n: "04", tag: "Внедрение", title: "Промышленные системы", icon: "systems",
       g: "var(--g-systems)", c: "var(--c-systems)",
       short: "IoT, SCADA и MES под ваш объект",
-      lead: "Разрабатываем и запускаем IoT, SCADA и MES на объекте. Ведём проект от пилота до промышленной эксплуатации.",
+      lead: "Разрабатываем и запускаем IoT, SCADA и MES на объекте. Разрабатываем интеграции, проверяем их на пилоте и переводим систему в промышленную эксплуатацию",
       term: "по дорожной карте", result: "Система в эксплуатации",
       scope: [
         ["IoT", "Сбор данных с оборудования и датчиков"],
@@ -116,14 +115,14 @@
       gets: [
         ["Пилот на объекте", "Проверяем решение на реальном оборудовании"],
         ["Промышленная эксплуатация", "Доводим систему до работы в штатном режиме"],
-        ["Под ваш стек", "Развиваем существующие системы или строим новые"],
+        ["Сопровождение после запуска", "Поддерживаем работу системы на объекте после перехода в штатный режим"],
       ],
     },
   };
   const ORDER = ["audit", "analysis", "architecture", "systems"];
-  const STAGES = { audit: "Аудит", analysis: "Анализ", architecture: "Архитектура", systems: "Внедрение" };
   const TOPICS = [
     ...ORDER.map((id) => ({ id, title: SERVICES[id].title, sub: SERVICES[id].short, icon: SERVICES[id].icon, g: SERVICES[id].g })),
+    { id: "atlas", title: "ATLAS", sub: "Комплексный аудит производства по авторской методологии", icon: "audit", g: "var(--g-audit)" },
     { id: "consult", title: "Нужна консультация", sub: "Пока не ясно, с чего начать", icon: "help" },
   ];
   const topicTitle = (id) => (TOPICS.find((t) => t.id === id) || {}).title || id;
@@ -143,7 +142,7 @@
   };
   const focusables = (root) =>
     $$('a[href], button:not([disabled]), input:not([disabled]):not([type="hidden"]), textarea, select, [tabindex]:not([tabindex="-1"])', root)
-      .filter((el) => el.offsetParent !== null || el === document.activeElement);
+      .filter((el) => !el.closest("[inert]") && el.getClientRects().length > 0 && getComputedStyle(el).visibility === "visible");
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
   const rafThrottle = (fn) => {
     let q = false;
@@ -197,7 +196,7 @@
     o.classList.add("is-open");
     o.setAttribute("aria-hidden", "false");
     lock.on();
-    setTimeout(() => (focus || focusables(o)[0])?.focus({ preventScroll: true }), 80);
+    setTimeout(() => { if (o.classList.contains("is-open")) (focus || focusables(o)[0])?.focus({ preventScroll: true }); }, 80);
   }
   function closeOverlay(o) {
     const i = stack.findIndex((s) => s.el === o);
@@ -207,7 +206,8 @@
     o.setAttribute("aria-hidden", "true");
     lock.off();
     s.onClose?.();
-    if (s.prev && document.contains(s.prev)) s.prev.focus({ preventScroll: true });
+    if (s.prev && document.contains(s.prev) && !s.prev.closest("[inert]")) s.prev.focus({ preventScroll: true });
+    else if (s.prev?.closest(".mega")) $(`[data-mega="${s.prev.closest(".mega").dataset.megaPanel}"]`)?.focus({ preventScroll: true });
   }
   function trapTab(root, e) {
     const f = focusables(root);
@@ -265,14 +265,14 @@
 
   /* ------------------------------------------------------------------ mega menu */
   const megaServices = `
-    <div class="mega" id="mega-services" data-mega-panel="services">
+    <div class="mega" id="mega-services" data-mega-panel="services" inert>
       <div class="mega-card">
         <div class="mega-links">
           ${ORDER.map((id, i) => {
             const s = SERVICES[id];
             return `<button class="mega-link" type="button" data-service="${id}" style="--i:${i}">
               <span class="mega-ico" style="--g:${s.g}">${I[s.icon]}</span>
-              <span><b>${s.title}</b><span>${s.short}. ${s.term[0].toUpperCase() + s.term.slice(1)}.</span></span>
+              <span><b>${s.title}</b><span>${s.short}${s.term ? ". " + s.term[0].toUpperCase() + s.term.slice(1) : ""}</span></span>
             </button>`;
           }).join("")}
         </div>
@@ -281,22 +281,22 @@
           <div>
             <span class="chip chip--dark">Методология</span>
             <h4>ATLAS©</h4>
-            <p>Аудит оборудования, процессов и информационных систем в одной работе. Срок от 4 недель.</p>
+            <p>Аудит оборудования, процессов и информационных систем в одной работе. Срок от 4 недель</p>
           </div>
           <a class="btn btn--light btn--sm" href="atlas.html">О методологии ${I.arrow}</a>
         </div>
       </div>
     </div>`;
+  const companyLinks = [
+    [H("about"), "users", "О компании", "Кто мы и как ведём проекты"],
+    [H("partners"), "box", "Клиенты и партнёры", "С кем работали"],
+    [H("faq"), "help", "Вопросы и ответы", "Сроки, формат, результат"],
+  ];
   const megaCompany = `
-    <div class="mega" id="mega-company" data-mega-panel="company">
+    <div class="mega" id="mega-company" data-mega-panel="company" inert>
       <div class="mega-card">
         <div class="mega-links">
-          ${[
-            [H("about"), "users", "О компании", "Кто мы и как ведём проекты"],
-            [H("process"), "route", "Как идёт проект", "Три этапа и результат каждого"],
-            [H("partners"), "box", "Клиенты и партнёры", "С кем работали"],
-            [H("faq"), "help", "Вопросы и ответы", "Сроки, формат, результат"],
-          ].map(([href, ic, t, d], i) => `<a class="mega-link" href="${href}" style="--i:${i}">
+          ${companyLinks.map(([href, ic, t, d], i) => `<a class="mega-link" href="${href}" style="--i:${i}">
               <span class="mega-ico mega-ico--plain">${I[ic]}</span>
               <span><b>${t}</b><span>${d}</span></span></a>`).join("")}
         </div>
@@ -328,6 +328,7 @@
     if (!btn || !panel) return;
     megaOpen = name;
     btn.setAttribute("aria-expanded", "true");
+    panel.inert = false;
     panel.classList.add("is-open");
     scrim.classList.add("is-on");
     syncHeader();
@@ -336,7 +337,9 @@
     if (!megaOpen) return;
     const btn = $(`[data-mega="${megaOpen}"]`);
     btn?.setAttribute("aria-expanded", "false");
-    $(`[data-mega-panel="${megaOpen}"]`)?.classList.remove("is-open");
+    const panel = $(`[data-mega-panel="${megaOpen}"]`);
+    panel.classList.remove("is-open");
+    panel.inert = true;
     scrim.classList.remove("is-on");
     megaOpen = null;
     if (restoreFocus) btn?.focus();
@@ -380,43 +383,53 @@
   const mnav = el("nav", { class: "mnav", id: "mnav", "aria-label": "Меню", "aria-hidden": "true" }, `
     <ul class="mnav-list">
       <li class="mnav-item" style="--i:0">
-        <button class="mnav-link" type="button" aria-expanded="false" data-mnav-acc>Услуги ${I.chev}</button>
-        <div class="mnav-sub" hidden>
+        <button class="mnav-link" type="button" aria-expanded="false" data-mnav-acc aria-controls="mnav-company">Компания ${I.chev}</button>
+        <div class="mnav-sub" id="mnav-company" hidden>
+          ${companyLinks.map(([href, icon, title]) => `<a href="${href}"><span class="mega-ico mega-ico--plain">${I[icon]}</span>${title}</a>`).join("")}
+        </div>
+      </li>
+      <li class="mnav-item" style="--i:1">
+        <button class="mnav-link" type="button" aria-expanded="false" data-mnav-acc aria-controls="mnav-services">Услуги ${I.chev}</button>
+        <div class="mnav-sub" id="mnav-services" hidden>
           ${ORDER.map((id) => `<button type="button" data-service="${id}"><span class="mega-ico" style="--g:${SERVICES[id].g}">${I[SERVICES[id].icon]}</span>${SERVICES[id].title}</button>`).join("")}
         </div>
       </li>
-      <li class="mnav-item" style="--i:1"><a class="mnav-link" href="atlas.html">ATLAS ${I.arrowUR}</a></li>
-      <li class="mnav-item" style="--i:2"><a class="mnav-link" href="${H("process")}">Как работаем ${I.arrowUR}</a></li>
-      <li class="mnav-item" style="--i:3"><a class="mnav-link" href="${H("about")}">Компания ${I.arrowUR}</a></li>
-      <li class="mnav-item" style="--i:4"><a class="mnav-link" href="${H("faq")}">Вопросы ${I.arrowUR}</a></li>
-      <li class="mnav-item" style="--i:5"><a class="mnav-link" href="contacts.html">Контакты ${I.arrowUR}</a></li>
+      <li class="mnav-item" style="--i:2"><a class="mnav-link" href="atlas.html">ATLAS ${I.arrowUR}</a></li>
+      <li class="mnav-item" style="--i:3"><a class="mnav-link" href="contacts.html">Контакты ${I.arrowUR}</a></li>
     </ul>
-    <div class="mnav-foot mnav-item" style="--i:6">
+    <div class="mnav-foot mnav-item" style="--i:4">
       <button class="btn btn--primary btn--lg btn--block" type="button" data-lead>Обсудить проект ${I.arrow}</button>
       <a class="btn btn--soft btn--lg btn--block" href="${PHONE_HREF}">${I.phone} ${PHONE}</a>
     </div>`);
+  mnav.inert = true;
   body.append(mnav);
   $$(".mnav-sub button", mnav).forEach((b) => b.classList.add("mnav-sub-btn"));
   function setMnav(open) {
     if (open === mnavOpen) return;
     mnavOpen = open;
+    mnav.inert = !open;
+    for (const background of $$("main, .ftr, .hdr-logo")) background.inert = open;
     mnav.classList.toggle("is-open", open);
     mnav.setAttribute("aria-hidden", String(!open));
     burger?.setAttribute("aria-expanded", String(open));
     header?.classList.toggle("is-menu", open);
     open ? lock.on() : lock.off();
+    if (open) $("[data-mnav-acc]", mnav).focus({ preventScroll: true });
+    else if (burger?.offsetWidth) burger.focus({ preventScroll: true });
     syncHeader();
   }
   burger?.addEventListener("click", () => setMnav(!mnavOpen));
-  $("[data-mnav-acc]", mnav).addEventListener("click", (e) => {
-    const b = e.currentTarget;
+  $$("[data-mnav-acc]", mnav).forEach((b) => b.addEventListener("click", () => {
     const sub = b.nextElementSibling;
     const open = b.getAttribute("aria-expanded") !== "true";
     b.setAttribute("aria-expanded", String(open));
     sub.hidden = !open;
-  });
+  }));
   $$("a", mnav).forEach((a) => a.addEventListener("click", () => setMnav(false)));
-  mqDesktop.addEventListener("change", (e) => e.matches && setMnav(false));
+  mqDesktop.addEventListener("change", (e) => {
+    if (e.matches) setMnav(false);
+    else closeMega();
+  });
 
   /* ------------------------------------------------------------------ service drawer */
   const drawer = el("div", { class: "overlay drawer", role: "dialog", "aria-modal": "true", "aria-labelledby": "drawer-title", "aria-hidden": "true" },
@@ -428,27 +441,23 @@
   function renderService(id) {
     const s = SERVICES[id];
     const li = (rows, ic) => rows.map(([b, t]) => `<li><i style="--c:${s.c}">${ic}</i><div><b>${b}</b><span>${t}</span></div></li>`).join("");
-    const steps = ORDER.map((k) => `<span class="${k === id ? "is-here" : ""}">${STAGES[k]}</span>`).join(I.arrow.replace("i-arrow", ""));
     return `
       <div class="drawer-grab" aria-hidden="true"></div>
       <div class="drawer-scroll">
-        <header class="drawer-hero" style="--g:${s.g}">
+        <header class="drawer-hero" data-tone="${id}" style="--g:${s.g}">
           <div class="drawer-hero-top" style="--i:0">
-            <span class="chip chip--glass">${s.n} · ${s.tag}</span>
             <button class="icon-btn drawer-close" type="button" data-close aria-label="Закрыть">${I.close}</button>
           </div>
           <h2 id="drawer-title" style="--i:1">${s.title}</h2>
           <p style="--i:2">${s.lead}</p>
           <div class="tile-meta" style="--i:3">
-            <span class="chip chip--glass">${I.clock.replace("<svg", '<svg width="14" height="14"')} ${s.term}</span>
+            ${s.term ? `<span class="chip chip--glass">${I.clock.replace("<svg", '<svg width="14" height="14"')} ${s.term}</span>` : ""}
             <span class="chip chip--glass">Результат: ${s.result.toLowerCase()}</span>
           </div>
         </header>
         <div class="drawer-body">
           <section class="drawer-block" style="--i:1"><h4>Что делаем</h4><ul class="drawer-list">${li(s.scope, I.target)}</ul></section>
           <section class="drawer-block" style="--i:2"><h4>Что вы получаете</h4><ul class="drawer-list">${li(s.gets, I.check)}</ul></section>
-          <section class="drawer-block" style="--i:3"><h4>Место в проекте</h4><div class="drawer-steps">${steps}</div></section>
-          ${s.link ? `<div style="--i:4"><a class="link-arrow" href="${s.link[0]}">${s.link[1]} ${I.arrow}</a></div>` : ""}
         </div>
       </div>
       <footer class="drawer-foot">
@@ -484,9 +493,9 @@
   const pillsHTML = (name, opts) => opts.map((o) => `<label class="pill-opt"><input type="radio" name="${name}" value="${o}" /><span>${o}</span></label>`).join("");
   const fieldHTML = (p, name, label, attrs = "", full = false) => `
     <div class="field ${full ? "field--full" : ""}" data-field="${name}">
-      <input id="${p}-${name}" name="${name}" placeholder=" " ${attrs} />
+      <input id="${p}-${name}" name="${name}" placeholder=" " aria-describedby="${p}-${name}-error" ${attrs} />
       <label for="${p}-${name}">${label}</label>
-      <span class="field-err" data-err></span>
+      <span id="${p}-${name}-error" class="field-err" data-err></span>
     </div>`;
   const leadFormHTML = (p) => `
     <form class="leadf" data-lead-form novalidate>
@@ -499,15 +508,16 @@
         <div class="lead-viewport">
           <div class="lead-step is-active" role="group" aria-labelledby="${p}-t0">
             <h3 class="lead-title" id="${p}-t0">Какая задача?</h3>
-            <p class="lead-hint">Можно выбрать несколько вариантов.</p>
+            <p class="lead-hint">Можно выбрать несколько вариантов</p>
             <div class="choice-grid">${TOPICS.map((t) => choiceHTML(p, t)).join("")}</div>
             <p class="lead-error" data-step-error role="alert"></p>
           </div>
           <div class="lead-step" role="group" aria-labelledby="${p}-t1">
             <h3 class="lead-title" id="${p}-t1">О предприятии</h3>
-            <p class="lead-hint">Поможет подготовиться к разговору. Шаг можно пропустить.</p>
+            <p class="lead-hint">Поможет подготовиться к разговору. Шаг можно пропустить</p>
             <div><span class="lead-label">Отрасль</span><div class="pills">${pillsHTML("industry", ["Производство", "Энергетика", "Логистика", "Инфраструктура", "Другое"])}</div></div>
             <div><span class="lead-label">Количество площадок</span><div class="pills">${pillsHTML("sites", ["Одна", "От 2 до 5", "Больше 5"])}</div></div>
+            <p class="lead-hint" data-assessment hidden></p>
             <div class="field" data-field="message">
               <textarea id="${p}-message" name="message" placeholder=" " rows="3"></textarea>
               <label for="${p}-message">Что хотите улучшить</label>
@@ -526,10 +536,10 @@
           </div>
           <div class="lead-step lead-done" tabindex="-1">
             <div class="done-check"><svg viewBox="0 0 88 88" aria-hidden="true"><circle cx="44" cy="44" r="40"/><path d="M28 45l11 11 21-23"/></svg></div>
-            <h3 class="lead-title">Заявка сформирована</h3>
-            <p class="lead-hint" style="margin:0;max-width:40ch">Письмо открылось в вашем почтовом клиенте. Отправьте его, и специалист свяжется с вами.</p>
+            <h3 class="lead-title">Черновик письма готов</h3>
+            <p class="lead-hint" style="margin:0;max-width:40ch">Откройте письмо и отправьте его на ${EMAIL}. Также можно скопировать текст и отправить его из своей почты</p>
             <div class="done-actions">
-              <a class="btn btn--soft btn--sm" data-done-mailto href="mailto:${EMAIL}">${I.mail} Открыть письмо ещё раз</a>
+              <a class="btn btn--soft btn--sm" data-done-mailto href="mailto:${EMAIL}">${I.mail} Открыть письмо в почте</a>
               <button class="btn btn--soft btn--sm" type="button" data-done-copy>${I.copy} Скопировать текст</button>
             </div>
             <ol class="done-steps">
@@ -545,21 +555,6 @@
         <button type="submit" class="btn btn--primary btn--lg btn--block" data-lead-next>Продолжить ${I.arrow}</button>
       </div>
     </form>`;
-
-  const formatPhone = (v) => {
-    let d = v.replace(/\D/g, "");
-    if (!d) return "";
-    if (d[0] === "8") d = "7" + d.slice(1);
-    if (d[0] !== "7") d = "7" + d;
-    d = d.slice(0, 11);
-    const a = d.slice(1, 4), b = d.slice(4, 7), c = d.slice(7, 9), e = d.slice(9, 11);
-    let out = "+7";
-    if (a) out += ` (${a}${a.length === 3 ? ")" : ""}`;
-    if (b) out += ` ${b}`;
-    if (c) out += `-${c}`;
-    if (e) out += `-${e}`;
-    return out;
-  };
 
   class LeadForm {
     constructor(form, { inline = false } = {}) {
@@ -581,13 +576,6 @@
       form.addEventListener("change", (e) => {
         if (e.target.name === "topic") this.setError(0, "");
         if (e.target.name === "consent") $("[data-consent]", form).classList.remove("is-invalid");
-      });
-      const phone = form.elements.phone;
-      phone.addEventListener("input", () => {
-        const pos = phone.value.length;
-        phone.value = formatPhone(phone.value);
-        if (phone.value === "+7") phone.value = "";
-        if (pos >= phone.value.length) phone.setSelectionRange(phone.value.length, phone.value.length);
       });
       ["name", "phone", "company", "email"].forEach((n) => {
         const input = form.elements[n];
@@ -614,8 +602,9 @@
       let err = "";
       if (n === "name" && v.length < 2) err = "Укажите имя";
       if (n === "company" && v.length < 2) err = "Укажите компанию";
-      if (n === "phone" && v.replace(/\D/g, "").length < 11) err = "Номер в формате +7 (900) 000-00-00";
+      if (n === "phone" && (!/^\+?[\d\s().-]+$/.test(v) || !/^\d{7,15}$/.test(v.replace(/\D/g, "")))) err = "Введите номер телефона, при необходимости с кодом страны";
       if (n === "email" && v && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) err = "Проверьте адрес почты";
+      input.setAttribute("aria-invalid", String(!!err));
       f.classList.toggle("is-invalid", !!err);
       f.classList.toggle("is-valid", !err && !!v);
       $("[data-err]", f).textContent = err;
@@ -651,6 +640,10 @@
     }
     go(n, dir = 1, animate = true) {
       if (n < 0 || n === this.i || n >= this.steps.length) return;
+      clearTimeout(this.t);
+      clearTimeout(this.focusTimer);
+      this.steps.forEach((step) => step.classList.remove("is-leave", "is-leave-back", "is-enter", "is-enter-back"));
+      this.vp.style.height = "";
       const from = this.steps[this.i];
       const to = this.steps[n];
       const h0 = this.vp.offsetHeight;
@@ -673,7 +666,12 @@
       this.i = n;
       this.update();
       const target = n === 3 ? to : $("input:not([type=checkbox]):not([type=radio]), textarea", to) || to;
-      if (n !== 0 || animate) setTimeout(() => target.focus?.({ preventScroll: true }), animate ? 360 : 0);
+      const scroller = $(".lead-scroll", this.form);
+      scroller.scrollTop = 0;
+      if (n !== 0 || animate) this.focusTimer = setTimeout(() => {
+        if (to.closest(".overlay:not(.is-open)")) return;
+        target.focus?.({ preventScroll: true });
+      }, animate ? 360 : 0);
     }
     update() {
       const done = this.i === 3;
@@ -682,7 +680,7 @@
       this.count.textContent = done ? "Готово" : `${this.i + 1} / 3`;
       this.back.hidden = this.i === 0 || done;
       this.foot.hidden = done;
-      this.next.innerHTML = this.i === 2 ? `Отправить заявку ${I.arrow}` : this.i === 1 ? `Продолжить ${I.arrow}` : `Продолжить ${I.arrow}`;
+      this.next.innerHTML = this.i === 2 ? `Подготовить письмо ${I.arrow}` : `Продолжить ${I.arrow}`;
       if (this.i === 1) {
         const hasAny = this.form.elements.industry.value || this.form.elements.sites.value || this.form.elements.message.value.trim();
         if (!hasAny) this.next.innerHTML = `Пропустить ${I.arrow}`;
@@ -696,6 +694,7 @@
         ["Отрасль", f.industry.value],
         ["Площадок", f.sites.value],
         ["Комментарий", f.message.value.trim()],
+        ["Экспресс-оценка", this.assessment],
         ["Имя", f.name.value.trim()],
         ["Телефон", f.phone.value.trim()],
         ["Компания", f.company.value.trim()],
@@ -710,26 +709,30 @@
       this.text = `${subject}\n\n${text}`;
       this.mailto = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
       $("[data-done-mailto]", this.form).href = this.mailto;
-      this.next.classList.add("is-loading");
-      setTimeout(() => {
-        this.next.classList.remove("is-loading");
-        window.location.href = this.mailto;
-        this.go(3, 1);
-      }, 650);
+      this.go(3, 1);
     }
     prefill({ topic, message } = {}) {
       if (topic) {
         const box = $(`input[name="topic"][value="${topic}"]`, this.form);
         if (box) box.checked = true;
       }
-      if (message) this.form.elements.message.value = message;
+      if (message) {
+        this.assessment = message;
+        const summary = $("[data-assessment]", this.form);
+        summary.textContent = message;
+        summary.hidden = false;
+      }
       this.update();
     }
     reset() {
       this.form.reset();
+      this.assessment = "";
+      $("[data-assessment]", this.form).hidden = true;
+      $$("[aria-invalid]", this.form).forEach((el) => el.removeAttribute("aria-invalid"));
+      $("[data-consent]", this.form).classList.remove("is-invalid");
       $$(".field", this.form).forEach((f) => f.classList.remove("is-invalid", "is-valid"));
       $$("[data-err], [data-step-error]", this.form).forEach((e) => (e.textContent = ""));
-      this.go(0, -1, this.i !== 3 ? false : true);
+      this.go(0, -1, this.i === 3);
       this.update();
     }
   }
@@ -771,14 +774,15 @@
     if (inlineLead) {
       if (inlineLead.i === 3) inlineLead.reset();
       inlineLead.prefill({ topic, message });
+      inlineLead.next.focus({ preventScroll: true });
       inlineHost.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
       return;
     }
     if (modalLead.i === 3) modalLead.reset();
     modalLead.prefill({ topic, message });
     openOverlay(modal, {
-      focus: topic ? modalLead.next : $('input[name="topic"]', modalForm),
-      onClose: () => { if (modalLead.i === 3) setTimeout(() => modalLead.reset(), 500); },
+      focus: modalLead.i === 0 && !topic ? $('input[name="topic"]', modalForm) : modalLead.next,
+      onClose: () => clearTimeout(modalLead.focusTimer),
     });
   }
 
@@ -812,7 +816,14 @@
     }
     if (e.key === "Tab") {
       if (stack.length) trapTab(stack[stack.length - 1].el, e);
-      else if (mnavOpen) trapTab(mnav, e);
+      else if (mnavOpen) {
+        const links = focusables(mnav);
+        const first = links[0], last = links[links.length - 1];
+        if (document.activeElement === burger || (e.shiftKey && document.activeElement === first) || (!e.shiftKey && document.activeElement === last)) {
+          e.preventDefault();
+          (document.activeElement === burger ? (e.shiftKey ? last : first) : burger)?.focus();
+        }
+      }
     }
   });
 
@@ -863,57 +874,6 @@
     heroImg.style.setProperty("--py", `${(y * 0.28).toFixed(1)}px`);
     heroImg.style.setProperty("--ps", (1 + (y / h) * 0.06).toFixed(4));
   };
-
-  /* ------------------------------------------------------------------ manifest: words fill on scroll */
-  const wordsHosts = $$("[data-words]").map((host) => {
-    const words = [];
-    [...host.childNodes].forEach((node) => {
-      if (node.nodeType === 3) {
-        const frag = document.createDocumentFragment();
-        node.textContent.split(/(\s+)/).forEach((part) => {
-          if (!part) return;
-          if (/^\s+$/.test(part)) return frag.append(part);
-          const s = el("span", { class: "w" });
-          s.textContent = part;
-          frag.append(s);
-          words.push(s);
-        });
-        node.replaceWith(frag);
-      } else if (node.nodeType === 1 && node.tagName !== "BR") {
-        node.classList.add("w");
-        words.push(node);
-      }
-    });
-    return { host, words };
-  });
-  const wordsScroll = () => {
-    wordsHosts.forEach(({ host, words }) => {
-      const r = host.getBoundingClientRect();
-      const p = clamp((innerHeight * 0.82 - r.top) / (r.height + innerHeight * 0.3), 0, 1);
-      const on = reduceMotion ? words.length : Math.ceil(p * words.length);
-      words.forEach((w, i) => w.classList.toggle("is-on", i < on));
-    });
-  };
-
-  /* ------------------------------------------------------------------ story (sticky process) */
-  const story = $("[data-story]");
-  if (story) {
-    const steps = $$(".story-step", story);
-    const panels = $$(".panel", story);
-    const stage = $(".story-stage", story);
-    const dots = $$(".story-dots i", story);
-    const setStep = (i) => {
-      steps.forEach((s, k) => s.classList.toggle("is-active", k === i));
-      panels.forEach((p, k) => p.classList.toggle("is-active", k === i));
-      dots.forEach((d, k) => d.classList.toggle("is-on", k === i));
-      stage.dataset.active = i;
-    };
-    const io = new IntersectionObserver((entries) => entries.forEach((en) => {
-      if (en.isIntersecting) setStep(steps.indexOf(en.target));
-    }), { rootMargin: mqDesktop.matches ? "-45% 0px -45% 0px" : "-60% 0px -30% 0px" });
-    steps.forEach((s) => io.observe(s));
-    setStep(0);
-  }
 
   /* ------------------------------------------------------------------ orbit (T / L / S) */
   const ORBIT_DIMS = ["t", "l", "s"];
@@ -1049,10 +1009,10 @@
       [101, "Управляемый", "rgba(20,179,125,.35)"],
     ];
     const RECS = [
-      [40, "audit", "Сначала нужны карта потерь и приоритеты. Без них сложно понять, какие вложения в автоматизацию окупятся."],
-      [65, "analysis", "Базовая автоматизация есть, но данные и процессы разрознены. Основные потери, скорее всего, на передаче данных между отделами и системами."],
-      [85, "architecture", "Системы работают. Следующий шаг: целевая схема интеграций и план развития без лишних систем и лицензий."],
-      [101, "systems", "Высокий уровень зрелости. Можно подключать новые линии и развивать MES на существующей основе."],
+      [40, "audit", "Сначала нужны карта потерь и приоритеты. Без них сложно понять, какие вложения в автоматизацию окупятся"],
+      [65, "analysis", "Базовая автоматизация есть, но данные и процессы разрознены. Основные потери, скорее всего, на передаче данных между отделами и системами"],
+      [85, "architecture", "Системы работают. Следующий шаг: целевая схема интеграций и план развития без лишних систем и лицензий"],
+      [101, "systems", "Высокий уровень зрелости. Можно подключать новые линии и развивать MES на существующей основе"],
     ];
     const ranges = $$("input[type=range]", check);
     const gauge = $("[data-gauge]", check);
@@ -1107,62 +1067,11 @@
       ctaLead.dataset.lead = rec[1];
       const weakText = weakVal >= 4 ? "слабых мест не отмечено" : WEAK[weakKey];
       weakEl.textContent = weakText;
-      check.__message = `Экспресс-оценка на сайте: ${score} из 100 (${lvl[1].toLowerCase()} уровень). Слабое место: ${weakText}.`;
+      check.__message = `Экспресс-оценка на сайте: ${score} из 100 (${lvl[1].toLowerCase()} уровень). Слабое место: ${weakText}`;
     };
     ranges.forEach((r) => r.addEventListener("input", calc));
     calc();
   }
-
-  /* ------------------------------------------------------------------ carousel */
-  $$("[data-carousel]").forEach((root) => {
-    const track = $(".carousel-track", root);
-    const prev = $(`[data-car-prev="${root.id}"]`);
-    const next = $(`[data-car-next="${root.id}"]`);
-    const bar = $(".carousel-progress span", root);
-    const stepSize = () => {
-      const c = track.children[0];
-      return c ? c.getBoundingClientRect().width + 16 : 300;
-    };
-    const sync = () => {
-      const max = track.scrollWidth - track.clientWidth;
-      const ratio = max > 0 ? track.scrollLeft / max : 0;
-      const w = clamp(track.clientWidth / track.scrollWidth, 0.08, 1);
-      bar?.style.setProperty("--w", `${w * 100}%`);
-      bar?.style.setProperty("--x", `${ratio * (1 / w - 1) * 100}%`);
-      if (prev) prev.disabled = track.scrollLeft < 4;
-      if (next) next.disabled = track.scrollLeft > max - 4;
-    };
-    prev?.addEventListener("click", () => track.scrollBy({ left: -stepSize(), behavior: "smooth" }));
-    next?.addEventListener("click", () => track.scrollBy({ left: stepSize(), behavior: "smooth" }));
-    track.addEventListener("scroll", rafThrottle(sync), { passive: true });
-    addEventListener("resize", rafThrottle(sync));
-    sync();
-    // drag to scroll (mouse)
-    let down = false, x0 = 0, s0 = 0, moved = false;
-    track.addEventListener("pointerdown", (e) => {
-      if (e.pointerType !== "mouse") return;
-      down = true; moved = false; x0 = e.clientX; s0 = track.scrollLeft;
-    });
-    addEventListener("pointermove", (e) => {
-      if (!down) return;
-      const dx = e.clientX - x0;
-      if (Math.abs(dx) > 4 && !moved) { moved = true; track.classList.add("is-dragging"); }
-      if (moved) track.scrollLeft = s0 - dx;
-    });
-    addEventListener("pointerup", () => {
-      if (!down) return;
-      down = false;
-      if (moved) {
-        track.classList.remove("is-dragging");
-        const sz = stepSize();
-        track.scrollTo({ left: Math.round(track.scrollLeft / sz) * sz, behavior: "smooth" });
-      }
-    });
-    track.addEventListener("keydown", (e) => {
-      if (e.key === "ArrowRight") { e.preventDefault(); next?.click(); }
-      if (e.key === "ArrowLeft") { e.preventDefault(); prev?.click(); }
-    });
-  });
 
   /* ------------------------------------------------------------------ accordion */
   $$(".acc-item").forEach((d) => {
@@ -1287,15 +1196,20 @@
 
   /* ------------------------------------------------------------------ to top */
   const toTop = el("button", { class: "to-top", type: "button", "aria-label": "Наверх" }, I.arrowUp);
-  body.append(toTop);
-  toTop.addEventListener("click", () => scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" }));
+  ($(".ftr-bottom-row") || body).append(toTop);
+  toTop.addEventListener("click", () => {
+    $(".hdr-logo")?.focus({ preventScroll: true });
+    window.scrollTo({ top: 0, behavior: "instant" });
+    syncHeader();
+  });
 
   /* ------------------------------------------------------------------ scroll loop */
   const onScroll = rafThrottle(() => {
     syncHeader();
     heroScroll();
-    wordsScroll();
-    toTop.classList.toggle("is-on", scrollY > innerHeight * 1.6);
+    const showTop = scrollY > innerHeight * 1.6;
+    toTop.classList.toggle("is-on", showTop);
+    toTop.inert = !mqMobile.matches && !showTop;
   });
   addEventListener("scroll", onScroll, { passive: true });
   addEventListener("resize", onScroll);

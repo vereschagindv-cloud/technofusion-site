@@ -59,15 +59,14 @@
           <span class="logo-word"><span class="logo-name"><i>TECH</i><b>NO</b>FUSION</span><small class="logo-sub">INDUSTRIAL IOT &amp; INTEGRATION</small></span>
         </a>
         <nav class="hdr-nav" aria-label="Основная навигация">
+          <button class="hdr-link" type="button" data-mega="company" aria-expanded="false" aria-controls="mega-company">Компания <svg class="ic i-chev"><use href="#i-chev"/></svg></button>
           <button class="hdr-link" type="button" data-mega="services" aria-expanded="false" aria-controls="mega-services">Услуги <svg class="ic i-chev"><use href="#i-chev"/></svg></button>
           <a class="hdr-link" href="atlas.html" aria-current="page">ATLAS</a>
-          <a class="hdr-link" href="index.html#process">Как работаем</a>
-          <button class="hdr-link" type="button" data-mega="company" aria-expanded="false" aria-controls="mega-company">Компания <svg class="ic i-chev"><use href="#i-chev"/></svg></button>
           <a class="hdr-link" href="contacts.html">Контакты</a>
         </nav>
         <div class="hdr-actions">
           <a class="hdr-phone" href="tel:+79650036305" aria-label="Позвонить: +7 965 003-63-05"><svg class="ic"><use href="#i-phone"/></svg><span>+7 965 003-63-05</span></a>
-          <button class="btn btn--primary btn--sm" type="button" data-lead="audit">Запросить аудит</button>
+          <button class="btn btn--primary btn--sm" type="button" data-lead="atlas">Запросить аудит</button>
           <button class="hdr-burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="mnav" data-burger><span></span><span></span></button>
         </div>
       </div>
@@ -85,7 +84,7 @@
           <p class="ahero-expand" data-intro style="--i:2"><b>A</b>udit of <b>T</b>echnology, <b>L</b>ean <b>A</b>nd <b>S</b>ystems</p>
           <p class="ahero-tagline" data-intro style="--i:3">Показывает, где автоматизация даст эффект и&nbsp;с&nbsp;чего начинать</p>
           <div class="hero-cta" data-intro style="--i:4">
-            <button class="btn btn--light btn--lg" type="button" data-lead="audit">Запросить аудит <svg class="ic i-arrow"><use href="#i-arrow"/></svg></button>
+            <button class="btn btn--light btn--lg" type="button" data-lead="atlas">Запросить аудит <svg class="ic i-arrow"><use href="#i-arrow"/></svg></button>
             <a class="btn btn--glass btn--lg" href="#result">Что вы получите</a>
           </div>
         </div>
@@ -114,14 +113,19 @@
     <section class="section" id="essence" style="padding-top:clamp(72px,8vw,112px)">
       <div class="shell essence" data-stagger>
         <div class="essence-main" data-reveal>
-          <p class="big">ATLAS это методология комплексного аудита производственного предприятия. Она показывает, где цифровизация даст <em>измеримый эффект</em> и&nbsp;с&nbsp;чего её начинать.</p>
-          <p class="lead">Сначала разбираемся, как работает производство и где теряются время, ресурсы и данные. Затем предлагаем решение и оцениваем, окупится ли оно.</p>
+          <p class="big">ATLAS это методология комплексного аудита производственного предприятия. Она показывает, где цифровизация даст <em>измеримый эффект</em> и&nbsp;с&nbsp;чего её начинать</p>
+          <p class="lead">Сначала разбираемся, как работает производство и где теряются время, ресурсы и данные. Затем предлагаем решение и оцениваем, окупится ли оно</p>
         </div>
         <aside class="essence-side" data-reveal>
           <span class="chip chip--glass" style="align-self:flex-start">Формат</span>
           <h3>Аудит от&nbsp;4&nbsp;недель</h3>
-          <p>На выходе пять документов: от отчёта о текущем состоянии до дорожной карты внедрения.</p>
-          <button class="btn btn--light" type="button" data-lead="audit">Запросить аудит <svg class="ic i-arrow"><use href="#i-arrow"/></svg></button>
+          <p>На выходе пять документов: от отчёта о текущем состоянии до дорожной карты внедрения</p>
+          <div class="atlas-price">
+            <p>Ориентировочная стоимость</p>
+            <strong aria-describedby="atlas-price-note">от&nbsp;1&nbsp;млн&nbsp;₽<sup aria-hidden="true">*</sup></strong>
+            <p id="atlas-price-note"><span aria-hidden="true">* </span>Итоговая стоимость зависит от инфраструктуры и бизнес-процессов на объектах заказчика</p>
+          </div>
+          <button class="btn btn--light" type="button" data-lead="atlas">Запросить аудит <svg class="ic i-arrow"><use href="#i-arrow"/></svg></button>
         </aside>
       </div>
     </section>
@@ -133,7 +137,7 @@
           <div style="display:grid;gap:20px">
             <h2 class="h-xl">Что оцениваем</h2>
           </div>
-          <p class="lead">Больше всего теряется при передаче данных и задач между оборудованием, процессами и информационными системами. Поэтому оцениваем их в одной работе.</p>
+          <p class="lead">Больше всего теряется при передаче данных и задач между оборудованием, процессами и информационными системами. Поэтому оцениваем их в одной работе</p>
         </div>
 
         <div class="dims-layout">
@@ -160,21 +164,21 @@
               <span class="dim-card-letter" aria-hidden="true">T</span>
               <div class="dim-card-top"><span class="mui-letter" style="--c:var(--c-audit)">T</span><span class="chip">Technology</span></div>
               <h3>Технологии</h3>
-              <p>Оборудование, датчики, АСУ ТП, уровень автоматизации и доступность данных с производства. Что можно подключить и как собрать единую картину в реальном времени.</p>
+              <p>Оборудование, датчики, АСУ ТП, уровень автоматизации и доступность данных с производства. Что можно подключить и как собрать единую картину в реальном времени</p>
               <div class="dim-tags"><span class="chip">Оборудование</span><span class="chip">Датчики</span><span class="chip">АСУ ТП</span><span class="chip">Доступность данных</span></div>
             </article>
             <article class="dim-card" data-venn-key="l" style="--c:var(--c-analysis)" data-reveal tabindex="0">
               <span class="dim-card-letter" aria-hidden="true">L</span>
               <div class="dim-card-top"><span class="mui-letter" style="--c:var(--c-analysis)">L</span><span class="chip">Lean</span></div>
               <h3>Процессы</h3>
-              <p>Потери, узкие места, простои, ручные операции, разрывы между планированием и исполнением. Часть эффекта получаем ещё до внедрения ИТ.</p>
+              <p>Потери, узкие места, простои, ручные операции, разрывы между планированием и исполнением. Часть эффекта получаем ещё до внедрения ИТ</p>
               <div class="dim-tags"><span class="chip">Потери</span><span class="chip">Узкие места</span><span class="chip">Простои</span><span class="chip">Ручные операции</span><span class="chip">План и факт</span></div>
             </article>
             <article class="dim-card" data-venn-key="s" style="--c:var(--c-arch)" data-reveal tabindex="0">
               <span class="dim-card-letter" aria-hidden="true">S</span>
               <div class="dim-card-top"><span class="mui-letter" style="--c:var(--c-arch)">S</span><span class="chip">Systems</span></div>
               <h3>Информационные системы</h3>
-              <p>ERP, MES, учёт, Excel и то, как данные проходят между уровнями. Находим дублирование, ручной перенос данных и точки интеграции.</p>
+              <p>ERP, MES, учёт, Excel и то, как данные проходят между уровнями. Находим дублирование, ручной перенос данных и точки интеграции</p>
               <div class="dim-tags"><span class="chip">ERP</span><span class="chip">MES</span><span class="chip">Учёт</span><span class="chip">Excel</span><span class="chip">Интеграции</span></div>
             </article>
           </div>
@@ -192,7 +196,7 @@
           <article class="bento-card" data-reveal>
             <span class="chip">Картина</span>
             <h3>Объективная картина производства</h3>
-            <p>Карта текущего состояния, собранная по данным обследования всех подразделений.</p>
+            <p>Карта текущего состояния, собранная по данным обследования всех подразделений</p>
             <div class="bento-visual" aria-hidden="true">
               <div class="mapviz">
                 <i style="--a:.1"></i><i style="--a:.2"></i><i style="--a:.14"></i><i style="--a:.3"></i><i style="--a:.12"></i><i style="--a:.08"></i><i style="--a:.22"></i><i style="--a:.4"></i><i style="--a:.16"></i><i style="--a:.1"></i><i style="--a:.26"></i><i style="--a:.12"></i>
@@ -205,7 +209,7 @@
           <article class="bento-card bento-card--dark" data-reveal>
             <span class="chip chip--dark">Эффект</span>
             <h3>Приоритеты по эффекту</h3>
-            <p>Каждая инициатива оценена по влиянию и сложности внедрения.</p>
+            <p>Каждая инициатива оценена по влиянию и сложности внедрения</p>
             <div class="bento-visual kpi-chips" aria-hidden="true">
               <span class="kpi-chip"><i><svg class="ic"><use href="#i-chart"/></svg></i>OEE</span>
               <span class="kpi-chip"><i><svg class="ic"><use href="#i-coins"/></svg></i>Себестоимость</span>
@@ -216,13 +220,13 @@
           <article class="bento-card" data-reveal>
             <span class="chip">Бюджет</span>
             <h3>Защита инвестиций</h3>
-            <p>Бюджет не уходит на решения, которые не закрывают реальных проблем предприятия.</p>
+            <p>Бюджет не уходит на решения, которые не закрывают реальных проблем предприятия</p>
             <svg class="ic shield" aria-hidden="true"><use href="#i-shield"/></svg>
           </article>
           <article class="bento-card bento-card--brand" data-reveal>
             <span class="chip chip--glass">План</span>
             <h3>Готовая дорожная карта</h3>
-            <p>Пошаговый план цифровизации: этапы, сроки и ожидаемый результат.</p>
+            <p>Пошаговый план цифровизации: этапы, сроки и ожидаемый результат</p>
             <div class="road" aria-hidden="true">
               <div><i>1</i><b>Быстрые улучшения</b></div>
               <div><i>2</i><b>Пилот</b></div>
@@ -241,24 +245,24 @@
           <div style="display:grid;gap:20px">
             <h2 class="h-xl">Чем ATLAS отличается</h2>
           </div>
-          <p class="lead">Большинство аудитов оценивают одно направление: ИТ, процессы или оборудование. ATLAS связывает все три уровня.</p>
+          <p class="lead">Большинство аудитов оценивают одно направление: ИТ, процессы или оборудование. ATLAS связывает все три уровня</p>
         </div>
         <div class="diff-grid" data-stagger>
           <article class="diff" data-reveal style="background:#fff">
             <span class="diff-n" aria-hidden="true">01</span>
-            <div><h3>Три измерения в одном аудите</h3><p>Оборудование, процессы и ИТ оцениваем вместе. Аудит одного направления не видит потерь, которые возникают между ними.</p></div>
+            <div><h3>Три измерения в одном аудите</h3><p>Оборудование, процессы и ИТ оцениваем вместе. Аудит одного направления не видит потерь, которые возникают между ними</p></div>
           </article>
           <article class="diff" data-reveal style="background:#fff">
             <span class="diff-n" aria-hidden="true">02</span>
-            <div><h3>Рекомендации от практиков</h3><p>Методологию создала команда, которая сама внедряет MES и IIoT. Каждая рекомендация технически реализуема.</p></div>
+            <div><h3>Рекомендации от практиков</h3><p>Методологию создала команда, которая сама внедряет MES и IIoT. Каждая рекомендация технически реализуема</p></div>
           </article>
           <article class="diff" data-reveal style="background:#fff">
             <span class="diff-n" aria-hidden="true">03</span>
-            <div><h3>Независимость от вендора</h3><p>Предлагаем то, что подходит предприятию: развитие существующих систем, точечную автоматизацию или комплексную платформу.</p></div>
+            <div><h3>Независимость от вендора</h3><p>Предлагаем то, что подходит предприятию: развитие существующих систем, точечную автоматизацию или комплексную платформу</p></div>
           </article>
           <article class="diff" data-reveal style="background:#fff">
             <span class="diff-n" aria-hidden="true">04</span>
-            <div><h3>Сначала процессы, потом цифра</h3><p>Сначала выстраиваем процессы, затем закрепляем их цифровыми инструментами. Автоматизация неработающего процесса эффекта не даёт.</p></div>
+            <div><h3>Сначала процессы, потом цифра</h3><p>Сначала выстраиваем процессы, затем закрепляем их цифровыми инструментами. Автоматизация неработающего процесса эффекта не даёт</p></div>
           </article>
         </div>
       </div>
@@ -348,7 +352,7 @@
             <button class="deliver-item" type="button" data-doc="3"><b class="n">04</b><span>Перечень инициатив с оценкой эффекта</span><svg class="ic"><use href="#i-arrow"/></svg></button>
             <button class="deliver-item" type="button" data-doc="4"><b class="n">05</b><span>Дорожная карта внедрения</span><svg class="ic"><use href="#i-arrow"/></svg></button>
           </div>
-          <div><button class="btn btn--primary btn--lg" type="button" data-lead="audit">Запросить аудит ATLAS <svg class="ic i-arrow"><use href="#i-arrow"/></svg></button></div>
+          <div><button class="btn btn--primary btn--lg" type="button" data-lead="atlas">Запросить аудит ATLAS <svg class="ic i-arrow"><use href="#i-arrow"/></svg></button></div>
         </div>
       </div>
     </section>
@@ -359,9 +363,9 @@
         <div class="cta" data-reveal="scale">
           <div class="cta-copy">
             <h2 class="h-xl">Запросите аудит ATLAS</h2>
-            <p class="lead">Начнём с короткого разбора без обязательств: обсудим производство и задачи и предложим объём аудита.</p>
+            <p class="lead">Начнём с короткого разбора без обязательств: обсудим производство и задачи и предложим объём аудита</p>
             <div class="cta-actions">
-              <button class="btn btn--light btn--lg" type="button" data-lead="audit">Оставить заявку <svg class="ic i-arrow"><use href="#i-arrow"/></svg></button>
+              <button class="btn btn--light btn--lg" type="button" data-lead="atlas">Оставить заявку <svg class="ic i-arrow"><use href="#i-arrow"/></svg></button>
               <a class="btn btn--glass btn--lg" href="tel:+79650036305"><svg class="ic"><use href="#i-phone"/></svg>+7 965 003-63-05</a>
             </div>
           </div>
@@ -379,12 +383,13 @@
             <svg class="logo-mark" aria-hidden="true"><use href="#logo-mark"/></svg>
             <span class="logo-word"><span class="logo-name"><i>TECH</i><b>NO</b>FUSION</span><small class="logo-sub">INDUSTRIAL IOT &amp; INTEGRATION</small></span>
           </a>
-          <p>Аудит и цифровизация производства. Методология бизнес-аудита ATLAS©.</p>
+          <p>Аудит и цифровизация производства. Авторская методология ATLAS©</p>
         </div>
         <div class="ftr-col">
           <h4>Услуги</h4>
           <ul>
-            <li><a href="index.html#service-audit" data-service="audit">Бизнес-аудит ATLAS</a></li>
+            <li><a href="index.html#service-audit" data-service="audit">Бизнес-аудит</a></li>
+            <li><a href="atlas.html">ATLAS</a></li>
             <li><a href="index.html#service-analysis" data-service="analysis">Системный анализ</a></li>
             <li><a href="index.html#service-architecture" data-service="architecture">Проектирование архитектуры</a></li>
             <li><a href="index.html#service-systems" data-service="systems">Промышленные системы</a></li>
@@ -394,8 +399,6 @@
           <h4>Компания</h4>
           <ul>
             <li><a href="index.html#about">О компании</a></li>
-            <li><a href="atlas.html">Методология ATLAS</a></li>
-            <li><a href="index.html#process">Как идёт проект</a></li>
             <li><a href="index.html#faq">Вопросы и ответы</a></li>
             <li><a href="contacts.html">Контакты</a></li>
           </ul>
