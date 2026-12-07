@@ -1293,7 +1293,7 @@ html.is-locked .hdr-bar { padding-right: var(--sbw); }
   min-height: 92svh; display: flex; align-items: center;
 }
 .ahero-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 40px; align-items: center; }
-.ahero-copy { display: grid; gap: 26px; position: relative; z-index: 1; }
+.ahero-copy { display: grid; gap: 26px; position: relative; z-index: 1; container-type: inline-size; }
 .ahero-title {
   font: 800 clamp(88px, 12.5vw, 190px)/0.8 var(--font-display); letter-spacing: -0.07em;
   background: linear-gradient(180deg, #ffffff 30%, rgba(255, 255, 255, 0.55));
@@ -1303,7 +1303,8 @@ html.is-locked .hdr-bar { padding-right: var(--sbw); }
 .ahero-title sup { font-size: 0.16em; letter-spacing: 0; margin: 0.35em 0 0 0.12em; -webkit-text-fill-color: var(--brand); color: var(--brand); font-weight: 600; }
 .ahero-expand { font: 600 clamp(18px, 2vw, 26px)/1.2 var(--font-display); letter-spacing: -0.02em; color: var(--on-dark-2); }
 .ahero-expand b { color: var(--brand); font-weight: 700; }
-.ahero-tagline { font: 700 clamp(26px, 3vw, 40px)/1.1 var(--font-display); letter-spacing: -0.04em; color: #fff; max-width: 18ch; }
+.ahero-tagline { font: 700 clamp(18px, 4.9cqi, 40px)/1.15 var(--font-display); letter-spacing: -0.04em; color: #fff; max-width: none; display: grid; }
+.ahero-tagline span { display: block; white-space: nowrap; }
 .ahero-orbit { position: relative; }
 .ahero-orbit .orbit { max-width: 600px; }
 
