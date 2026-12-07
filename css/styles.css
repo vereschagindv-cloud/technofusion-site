@@ -1286,7 +1286,7 @@ html.is-locked .hdr-bar { padding-right: var(--sbw); }
 .ahero-title sup { font-size: 0.16em; letter-spacing: 0; margin: 0.35em 0 0 0.12em; -webkit-text-fill-color: var(--brand); color: var(--brand); font-weight: 600; }
 .ahero-expand { font: 600 clamp(18px, 2vw, 26px)/1.2 var(--font-display); letter-spacing: -0.02em; color: var(--on-dark-2); }
 .ahero-expand b { color: var(--brand); font-weight: 700; }
-.ahero-kind { max-width: 16em; font: 800 clamp(28px, 3.4vw, 42px)/1.15 var(--font-display); letter-spacing: -0.035em; color: #fff; }
+.ahero-kind { max-width: 12em; font: 800 clamp(36px, 5.2vw, 64px)/1.08 var(--font-display); letter-spacing: -0.04em; color: #fff; }
 .ahero-orbit { position: relative; }
 .ahero-orbit .orbit { max-width: 600px; }
 
