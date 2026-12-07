@@ -995,13 +995,15 @@ html.is-locked .hdr-bar { padding-right: var(--sbw); }
 .company-phone svg { width: 17px; color: var(--brand); }
 
 .logos { margin-top: clamp(56px, 7vw, 88px); }
+.marquee-rows { display: grid; gap: 12px; }
 .marquee {
   overflow: hidden;
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
   mask-image: linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent);
 }
 .marquee-track { display: flex; width: max-content; animation: marquee 38s linear infinite; }
-.marquee:hover .marquee-track { animation-play-state: paused; }
+.marquee-track--back { animation-duration: 46s; animation-direction: reverse; animation-delay: -9s; }
+.marquee-rows:hover .marquee-track { animation-play-state: paused; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 .marquee-group { display: flex; gap: 16px; padding-right: 16px; }
 .logo-chip {
