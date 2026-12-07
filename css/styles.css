@@ -426,15 +426,6 @@ html.is-locked .hdr-bar { padding-right: var(--sbw); }
     radial-gradient(30% 30% at 55% 105%, rgba(255, 106, 43, 0.12), transparent 70%);
   animation: aurora 18s var(--ease-io) infinite alternate;
 }
-.hero-bg::after {
-  content: ""; position: absolute; inset: 0;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
-  background-size: 64px 64px;
-  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 60% 30%, #000 20%, transparent 75%);
-  mask-image: radial-gradient(ellipse 70% 60% at 60% 30%, #000 20%, transparent 75%);
-}
 @keyframes aurora {
   0% { transform: translate3d(0, 0, 0) rotate(0deg); }
   100% { transform: translate3d(-3%, 2%, 0) rotate(6deg); }
