@@ -275,15 +275,10 @@ html.is-locked .hdr-bar { padding-right: var(--sbw); }
 .logo { display: inline-flex; align-items: center; gap: 10px; flex: none; color: #2b333c; transition: color 0.35s var(--ease); }
 .logo-mark { width: 42px; height: 42px; flex: none; overflow: visible; transition: transform 1s var(--spring); }
 .logo:hover .logo-mark { transform: rotate(-18deg); }
-.logo-word { display: block; font-family: "Montserrat", var(--font-text); line-height: 1; white-space: nowrap; }
-.logo-name { display: block; font-size: 18px; font-weight: 500; letter-spacing: 0.02em; }
-.logo-name i { font-style: normal; font-weight: 600; }
-.logo-name b { font-weight: 800; }
-.logo-sub { display: block; margin-top: 5px; font-size: 8.4px; font-weight: 500; letter-spacing: 0.175em; opacity: 0.6; }
+.logo-wordmark { display: block; width: 156px; height: 30px; }
 .logo--footer { color: #eef2f6; }
 .logo--footer .logo-mark { width: 54px; height: 54px; }
-.logo--footer .logo-name { font-size: 22px; }
-.logo--footer .logo-sub { font-size: 10px; margin-top: 6px; }
+.logo--footer .logo-wordmark { width: 201px; height: 39px; }
 .hdr-nav { display: flex; align-items: center; gap: 2px; margin-left: 8px; }
 .hdr-link {
   position: relative; display: inline-flex; align-items: center; gap: 4px;
